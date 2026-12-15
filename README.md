@@ -2,7 +2,7 @@
 
 **Software Engineering Student & Developer** focused on building practical software, algorithms, CLI tools, and web applications.
 
-> 🇹🇷 **Kısa Özet:** Yazılım geliştirme, algoritmalar, web uygulamaları ve CLI araçları üzerine projeler geliştiren bir Yazılım Mühendisliği öğrencisi / geliştiriciyim.
+
 
 ---
 
