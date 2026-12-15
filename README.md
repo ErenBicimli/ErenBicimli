@@ -33,3 +33,9 @@
 ### 📊 GitHub Activity
 
 ![Eren's GitHub stats](https://github-readme-stats.vercel.app/api?username=ErenBicimli&show_icons=true&theme=tokyonight)
+
+---
+
+### 📫 Connect with Me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/eren-bi%C3%A7imli-78aa7a330/)
