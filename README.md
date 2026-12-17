@@ -21,9 +21,7 @@
 
 ---
 
-### 📊 GitHub Activity
 
-![Eren's GitHub stats](https://github-readme-stats.vercel.app/api?username=ErenBicimli&show_icons=true&theme=tokyonight)
 
 ---
 
